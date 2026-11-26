@@ -1,7 +1,10 @@
 # 👋 Hey, I'm Chanryle Jay Cagara
 
-**Systems Developer | AI-native builder shipping production platforms solo**
-Currently the sole developer of a live operations platform for a US home-care agency: scheduling intelligence, caregiver-client matching, AI care-note review, and SMS automation. In production since June 2026.
+**AI Specialist at ESS | Systems Developer**
+
+At Evolution Skilled Solution (ESS), I built the recruitment workspace and reconciled **3,927 records** between monday.com and PostgreSQL. Recruiters can check an applicant’s stage, request references and book an induction from one profile. [Explore the ESS recruitment demo](https://chanryle-cagara.vercel.app/ess-recruitment-demo/).
+
+Previously, I designed, built and handed over a Care scheduling app as the sole developer for Devoted Care Services. That freelance contract ran from June to August 2026. [Try the Care scheduling demo](https://chanryle-cagara.vercel.app/devoted-shift-demo/find-coverage.html).
 
 📍 Manila, Philippines · 💼 [LinkedIn](https://linkedin.com/in/chanrylejay) · 🌐 [Portfolio](https://chanryle-cagara.vercel.app) · 📧 chanrylecagara@gmail.com
 
